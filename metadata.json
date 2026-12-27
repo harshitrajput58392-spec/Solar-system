@@ -1,0 +1,6 @@
+{
+  "name": "AstroKids",
+  "description": "A playful voice-guided solar system learning app where children explore planets, listen to stories, take voice quizzes, and collect space badges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

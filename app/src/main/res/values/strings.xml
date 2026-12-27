@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">AstroKids</string>
+
+    <!-- Navigation -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_studio">Voices</string>
+
+    <!-- Explore screen -->
+    <string name="hero_badge_label">VOICE GUIDE</string>
+    <string name="hero_title">Solar System Explorer</string>
+    <string name="hero_subtitle">Tap any planet to hear its story!</string>
+    <string name="action_hear_welcome">Hear Welcome</string>
+    <string name="action_stop_voice">Stop Voice</string>
+    <string name="section_choose_world">Choose a World</string>
+    <string name="mode_cards">Cards</string>
+    <string name="mode_orbit">Orbit Map</string>
+    <string name="orbit_hint">Tap any spinning world to listen and zoom in!</string>
+    <string name="stat_discovered">Found</string>
+    <string name="stat_stars">Stars</string>
+    <string name="stat_voice">Voice</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_open_story">Open Story</string>
+
+    <!-- Planet detail -->
+    <string name="cd_back">Go back</string>
+    <string name="cd_planet_illustration">Illustration of %1$s</string>
+    <string name="tap_planet_hint">Tap %1$s to hear it say hi!</string>
+    <string name="tab_story">My Story</string>
+    <string name="tab_facts">Fun Facts</string>
+    <string name="tab_stats">Space Stats</string>
+    <string name="action_read_story">Read Story Aloud</string>
+    <string name="action_reading_now">Reading Aloud…</string>
+    <string name="action_read_all_facts">Read All Facts</string>
+    <string name="action_previous_world">Previous</string>
+    <string name="action_next_world">Next</string>
+    <string name="size_compare_title">Size Compared to Earth</string>
+    <string name="badge_discovered">Discovered!</string>
+
+    <!-- Quiz screen -->
+    <string name="quiz_title">Space Voice Quiz</string>
+    <string name="quiz_subtitle">Listen to the clue and tap the right world!</string>
+    <string name="quiz_start_button">Start Quiz</string>
+    <string name="quiz_hear_question">Hear Question</string>
+    <string name="quiz_next_question">Next Question</string>
+    <string name="quiz_play_again">Play Again</string>
+    <string name="quiz_question_counter">Question %1$d of %2$d</string>
+    <string name="quiz_score_label">Score</string>
+    <string name="quiz_streak_label">Streak</string>
+    <string name="quiz_best_label">Best</string>
+    <string name="quiz_complete_title">Blast-Off Brilliant!</string>
+    <string name="quiz_topic_all">All Mix</string>
+    <string name="quiz_topic_who">Who Am I?</string>
+    <string name="quiz_topic_facts">Wild Facts</string>
+
+    <!-- Voice studio & badges -->
+    <string name="studio_title">Voice Studio &amp; Badges</string>
+    <string name="studio_subtitle">Pick your favorite cosmic storyteller!</string>
+    <string name="section_pick_voice">Storyteller Voices</string>
+    <string name="section_speed">Reading Speed</string>
+    <string name="speed_slow">Slow</string>
+    <string name="speed_normal">Normal</string>
+    <string name="speed_fast">Fast</string>
+    <string name="auto_read_title">Auto-read planet stories</string>
+    <string name="auto_read_desc">Start speaking right when you open a world</string>
+    <string name="action_test_voice">Test This Voice!</string>
+    <string name="section_device_voices">Device Voices</string>
+    <string name="section_badges">Explorer Badges</string>
+    <string name="section_progress">Your Rank</string>
+    <string name="action_reset_progress">Reset Progress</string>
+    <string name="reset_dialog_title">Start a fresh mission?</string>
+    <string name="reset_dialog_body">This clears discovered planets, quiz best score, and earned stars.</string>
+    <string name="action_confirm_reset">Reset</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="tts_unavailable_banner">Voice playback is unavailable on this device right now. Visual highlights are still active!</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Colorful storybook illustration of the solar system</string>
+    <string name="cd_astronaut_guide">Captain Nova wearing glowing headphones</string>
+    <string name="cd_quiz_rocket">Toy space rocket blasting off through starry sky</string>
+    <string name="cd_trophy">Golden smiling star space explorer trophy</string>
+</resources>
